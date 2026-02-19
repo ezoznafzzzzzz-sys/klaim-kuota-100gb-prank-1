@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Scanner Kejeniusan 2026</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: linear-gradient(to right, #00c6ff, #0072ff);
+      color: white;
+      margin-top: 100px;
+    }
+    input {
+      padding: 10px;
+      font-size: 16px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🔍 klaim kuota 100gb 🔍</h1>
+  <p>Masukkan nama kamu:</p>
+  <input type="text" id="nama">
+  <br><br>
+  <button onclick="prank()">Scan Sekarang</button>
+
+  <h2 id="hasil"></h2>
+
+  <script>
+    function prank() {
+      let nama = document.getElementById("nama").value;
+      document.getElementById("hasil").innerHTML =
+        " WOOOOOOO " + nama + " MUDAH AMAT KETIPU! ";
+    }
+  </script>
+
+</body>
+</html>
